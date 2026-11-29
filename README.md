@@ -1,2 +1,2 @@
-# Dr. Mohd Firoj — visual portfolio (v2)
+# Dr. Mohd Firoj — visual portfolio 
 
